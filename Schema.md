@@ -1,20 +1,20 @@
-DateActivities(ID, dateID, activityID)
+DateActivity(ID, dateID, activityID)
 * Public key - id - a unique identifier for the date activity
 * Foreign key - date_id - an id to link to a past date references Dates table
 * Foreign key - activity_id - id that links to the Activities table
 
-Dates(ID, user_id, time)
+Date(ID, user_id, time)
 * PK - id - a unique id to identify the date 
 * FK - user_id - the user id of the user
 * time - the datetime representation of the time the date began
 
-Users(username, password, preferences)
+User(username, password, preferences)
 * Public Key - username - Unique identifier for each user
 * Foreign Keys - None, because we shouldn’t need to cross this with any other tables
 * Password - User Password, salted and hashed
 * Preferences - JSON data of what user prefers (Movie Rating, Cost, Distance)
 
-Activities(ID, type, active, description, url, cost, duration, location)
+Activity(ID, type, active, description, url, cost, duration, location)
 * Public Key - id - a unique identifier for each activity type
 * type - broad category that the activity belongs to (movie, restaurant, hike, etc.)
 * active - a flag that marks whether an activity requires physical exertion
